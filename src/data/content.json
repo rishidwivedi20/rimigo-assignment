@@ -1,0 +1,67 @@
+{
+  "brand": "Rimigo",
+  "nav": {
+    "actions": [
+      { "id": "login", "label": "Log In", "variant": "ghost" },
+      { "id": "plan", "label": "Plan my trip", "variant": "primary" }
+    ]
+  },
+  "hero": {
+    "flag": "🇮🇩",
+    "kicker": "Readymade trip plans for",
+    "title": "Bali",
+    "infoCards": [
+      { "id": "duration", "icon": "calendar-days", "label": "IDEAL DURATION", "value": "12-15 days" },
+      { "id": "visa", "icon": "id-card", "label": "VISA INFO", "value": "eVisa - 15 days" }
+    ],
+    "weather": {
+      "title": "BEST MONTHS TO VISIT",
+      "months": [
+        { "m": "J", "temp": "32°C", "icon": "⛅", "height": 48, "level": "warm" },
+        { "m": "F", "temp": "32°C", "icon": "☀️", "height": 48, "level": "warm" },
+        { "m": "M", "temp": "32°C", "icon": "🌤️", "height": 80, "level": "best" },
+        { "m": "A", "temp": "28°C", "icon": "☀️", "height": 80, "level": "best" },
+        { "m": "M", "temp": "25°C", "icon": "🌧️", "height": 64, "level": "good" },
+        { "m": "J", "temp": "30°C", "icon": "☀️", "height": 36, "level": "avoid" },
+        { "m": "J", "temp": "33°C", "icon": "☀️", "height": 48, "level": "warm" },
+        { "m": "A", "temp": "27°C", "icon": "🌧️", "height": 48, "level": "warm" },
+        { "m": "S", "temp": "29°C", "icon": "☀️", "height": 64, "level": "best" },
+        { "m": "O", "temp": "31°C", "icon": "⛅", "height": 72, "level": "best" },
+        { "m": "N", "temp": "26°C", "icon": "☀️", "height": 72, "level": "best" },
+        { "m": "D", "temp": "34°C", "icon": "⛈️", "height": 56, "level": "good" }
+      ]
+    }
+  },
+  "customise": {
+    "titlePrefix": "CUSTOMISE YOUR",
+    "titleHighlight": "BALI",
+    "titleSuffix": "TRIP",
+    "subtitle": "Popular choices from travellers",
+    "filters": [
+      { "id": "group", "icon": "🧑‍🤝‍🧑", "label": "GROUP TYPE", "value": "Couple with kids" },
+      { "id": "duration", "icon": "📅", "label": "DURATION", "value": "7-10 days" },
+      { "id": "budget", "icon": "💰", "label": "BUDGET (PER HEAD)", "value": "₹80k - ₹1.4L" },
+      { "id": "food", "icon": "🍽️", "label": "FOOD PREFS.", "value": "Vegetarian" },
+      { "id": "occasion", "icon": "🎉", "label": "OCCASION", "value": "Leisure" }
+    ],
+    "chips": [
+      { "label": "Villa w/ Pool" },
+      { "label": "With Kids" },
+      { "label": "7-14 Days" },
+      { "label": "Vegetarian", "active": true },
+      { "label": "Honeymoon" },
+      { "label": "Offbeat Places" },
+      { "label": "Balinese Massage" }
+    ],
+    "resultsText": "40 results found",
+    "sortLabel": "Sort",
+    "viewMoreLabel": "View More"
+  },
+  "mobile": {
+    "filtersLabel": "Filters",
+    "sortLabel": "Sort",
+    "quickFilters": ["Group Type", "Duration", "Budget", "Food Prefs.", "Occassion"],
+    "createOwnTrip": "CREATE YOUR OWN TRIP",
+    "planMyTrip": "Plan my trip"
+  }
+}

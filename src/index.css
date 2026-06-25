@@ -1,0 +1,57 @@
+@import 'tailwindcss';
+
+/*
+ * Design tokens mirrored 1:1 from the Figma file's variables.
+ * (Text/Brand Strong, Fill/Brand, Fill/Success, Icon/Warning, Icon/Error, …)
+ */
+@theme {
+  /* Brand */
+  --color-brand: #7011f6;
+  --color-brand-dark: #4d1d91;
+  --color-brand-strong: #430a94;
+  --color-brand-subtle: #e2cffd;
+
+  /* Ink / surfaces */
+  --color-ink: #0d0c0d; /* Text Primary & Surface Inverse */
+  --color-secondary: #343335;
+  --color-tertiary: #4f4f50;
+  --color-placeholder: #acaaae;
+  --color-page: #f5f4f7; /* Surface Page / Fill Subtle */
+  --color-line: #dfdde0; /* Border / Surface Subtle */
+
+  /* Status (weather bars) */
+  --color-success: #00a878; /* Fill/Success */
+  --color-success-deep: #00875a;
+  --color-success-ink: #006548;
+  --color-warning: #ffa400; /* Border/Warning */
+  --color-warning-ink: #996200; /* Icon/Warning */
+  --color-error: #73101c; /* Icon/Error */
+
+  /* Typography */
+  --font-title: 'Red Hat Display', system-ui, sans-serif;
+  --font-body: 'Manrope', system-ui, sans-serif;
+  --font-script: 'Caveat', cursive;
+  --font-logo: 'Quicksand', system-ui, sans-serif;
+}
+
+html {
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  text-rendering: optimizeLegibility;
+}
+
+body {
+  margin: 0;
+  font-family: var(--font-body);
+  background: var(--color-page);
+  color: var(--color-ink);
+}
+
+/* Hide scrollbars on the horizontally-scrolling mobile rails */
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
