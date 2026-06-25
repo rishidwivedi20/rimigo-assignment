@@ -53,3 +53,16 @@ public/assets/
 - The **chips** below the customise card are interactive (click to toggle).
 - The flag is rendered as an **inline SVG** (emoji flags don't render on Windows).
 - Responsive: desktop layout >= 768px; the mobile frame layout below that.
+
+## Screenshots
+
+*(Please add your screenshots to the `screenshots/` folder so they appear here)*
+
+### Desktop Hero
+![Desktop Hero](screenshots/desktop-hero.png)
+
+### Desktop Customise
+![Desktop Customise](screenshots/desktop-customise.png)
+
+### Mobile View
+![Mobile View](screenshots/mobile-view.png)
